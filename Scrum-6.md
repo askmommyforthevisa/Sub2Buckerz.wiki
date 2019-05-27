@@ -9,3 +9,5 @@ Planning/Demo: We talked about how we were going to present our demo because it 
 Wiki/Burndown Chart: We finished the wiki and the final burndown chart and uploaded everything to our wiki on github.
 
 Daily Photo:
+
+![unnamed](https://user-images.githubusercontent.com/45759406/58428147-a0434880-806f-11e9-9274-4916b14cf43c.jpg)
