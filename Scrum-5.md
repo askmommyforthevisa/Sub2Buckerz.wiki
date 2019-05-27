@@ -5,3 +5,5 @@ Stand up Meeting: Today at the stand up meeting the main focus of discussion was
 Eliminating a user story: Today we eliminated the user story, "As a person who likes audio, I need to be able to have audio on the website." This is a very important feature that we needed to add because everybody knows that a website will be more enjoyable if there is audio. We did this by researching online and finding code that will allow us to add audio.
 
 Updating Wiki and Burndown Chart: I updated the wiki and burndown chart.
+
+Daily Photo:
