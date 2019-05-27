@@ -1,8 +1,10 @@
-Welcome to the Sub2Buckerz wiki!
+Welcome to the Sub2Buckerz wiki! Here you will find the sprint planning, sprint retrospective and the summaries of each scrum.
 
-Meet our team:
+Our Team:
 
+Drake: Main Coder and Designer
 
+Declan: Product Owner and Scrum Master
 
 Goals:
 - Finish with a minimum viable product.
