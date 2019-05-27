@@ -7,3 +7,5 @@ Eliminating a user story: Today we eliminated the user story, "As a person who l
 Updating Wiki and Burndown Chart: I updated the wiki and burndown chart.
 
 Daily Photo:
+
+![unnamed-1](https://user-images.githubusercontent.com/45759406/58428132-928dc300-806f-11e9-9cfc-75732043a56c.jpg)
