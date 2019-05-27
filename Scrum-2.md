@@ -7,6 +7,6 @@ Eliminating a user story: Today we eliminated the user story "As a gamer I need 
 
 Wiki and Burndown: Updated wiki and burndown chart. 
 
-
+Daily Photo:
 
 ![IMG_1734](https://user-images.githubusercontent.com/45759406/58392288-4ad35100-8007-11e9-8901-3e5916f1458d.jpeg)
